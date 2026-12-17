@@ -1,0 +1,8 @@
+data/
+node_modules/
+dist/
+.venv/
+__pycache__/
+test-results/
+.pytest_cache/
+.ruff_cache/
